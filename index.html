@@ -1,0 +1,153 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartLearn - Student Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div class="student-info">
+    <h3 id="studentName">Student</h3>
+    <p id="studentEmail"></p>
+</div>
+    <div class="sidebar">
+       <h2 id="welcomeMessage">
+    Welcome to SmartLearn!
+</h2>
+
+        <a href="#">Dashboard</a>
+        <a href="#courses">My Courses</a>
+        <a href="#assignments">Assignments</a>
+        <a href="#progress">My Progress</a>
+        <a href="#profile">Profile</a>
+        <a href="#" onclick="logout()">Logout</a>
+    </div>
+
+    <div class="main">
+
+        <header>
+            <h1>Welcome,R.PRATHYUSHA! 👋</h1>
+            <p>Continue your learning journey.</p>
+        </header>
+
+        <section class="stats">
+            <div class="card">
+                <h3>My Courses</h3>
+                <h2>4</h2>
+            </div>
+
+            <div class="card">
+                <h3>Assignments</h3>
+                <h2>3</h2>
+            </div>
+
+            <div class="card">
+                <h3>Completed</h3>
+                <h2>2</h2>
+            </div>
+        </section>
+
+        <section id="courses">
+            <h2>My Courses</h2>
+
+            
+<div id="courseDetails" class="course-details">
+    <h2 id="courseTitle">Course Details</h2>
+
+    <p id="courseDescription">
+        Select a course to view lessons.
+    </p>
+
+    <h3>Course Lessons</h3>
+
+    <div id="lessonList"></div>
+
+    <p id="courseProgress">Progress: 0%</p>
+
+    <button onclick="closeCourse()">Close Course</button>
+</div>
+
+
+                <div class="course-card">
+                    <h3>JavaScript</h3>
+                    <p>Learn programming basics.</p>
+                    <button onclick="startCourse('JavaScript')">
+                        Start Learning
+                    </button>
+                </div>
+
+                <div class="course-card">
+                    <h3>Python</h3>
+                    <p>Learn Python programming.</p>
+                    <button onclick="startCourse('Python')">
+                        Start Learning
+                    </button>
+                </div>
+
+                <div class="course-card">
+                    <h3>Java</h3>
+                    <p>Learn object-oriented programming.</p>
+                    <button onclick="startCourse('Java')">
+                        Start Learning
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        
+<section id="assignments">
+    <h2>Assignment Management</h2>
+
+    <div class="card">
+        <h3>Add New Assignment</h3>
+
+        <input
+            type="text"
+            id="assignmentName"
+            placeholder="Enter assignment name"
+        >
+
+        <input
+            type="date"
+            id="assignmentDate"
+        >
+
+        <button onclick="addAssignment()">
+            Add Assignment
+        </button>
+    </div>
+
+    <h3 class="assignment-heading">My Assignments</h3>
+
+    <div id="assignmentList"></div>
+</section>
+
+        <section id="progress">
+            <h2>My Progress</h2>
+            <div class="card">
+                <p>HTML & CSS - 70%</p>
+                <progress value="70" max="100"></progress>
+
+                <p>JavaScript - 40%</p>
+                <progress value="40" max="100"></progress>
+            </div>
+        </section>
+
+        <section id="profile">
+            <h2>My Profile</h2>
+            <div class="card">
+                <p>Name: Laxmi</p>
+                <p>Role: Student</p>
+            </div>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

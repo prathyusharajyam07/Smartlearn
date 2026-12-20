@@ -1,0 +1,199 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartLearn - Online Learning</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f8fafc;
+            color: #1e293b;
+        }
+
+        header {
+            background: white;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 8px #ddd;
+        }
+
+        .logo {
+            color: #1e3a8a;
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        nav a {
+            text-decoration: none;
+            margin-left: 20px;
+            color: #334155;
+            font-weight: bold;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 100px 20px;
+            background: #dbeafe;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            color: #1e3a8a;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 13px 25px;
+            background: #2563eb;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            margin: 8px;
+        }
+
+        .btn:hover {
+            background: #1e40af;
+        }
+
+        .features {
+            padding: 60px 8%;
+            text-align: center;
+        }
+
+        .features h2 {
+            color: #1e3a8a;
+            margin-bottom: 30px;
+        }
+
+        .feature-container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .feature {
+            background: white;
+            padding: 30px;
+            width: 250px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px #ddd;
+        }
+
+        .feature h3 {
+            color: #2563eb;
+            margin-bottom: 15px;
+        }
+
+        footer {
+            background: #1e3a8a;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media(max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 5px;
+            }
+
+            .hero h1 {
+                font-size: 30px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">SmartLearn</div>
+
+    <nav>
+        <a href="home.html">Home</a>
+        <a href="#about">About</a>
+        <a href="#features">Features</a>
+        <a href="login.html">Login</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Learn Smarter, Grow Faster!</h1>
+
+    <p>
+        Improve your skills with SmartLearn.
+        Learn new technologies and track your progress.
+    </p>
+
+    <a href="register.html" class="btn">
+        Get Started
+    </a>
+
+    <a href="login.html" class="btn">
+        Login
+    </a>
+</section>
+
+<section class="features" id="about">
+    <h2>About SmartLearn</h2>
+
+    <p>
+        SmartLearn is an online learning platform
+        that helps students learn new skills,
+        complete lessons and track their progress.
+    </p>
+</section>
+
+<section class="features" id="features">
+
+    <h2>Our Features</h2>
+
+    <div class="feature-container">
+
+        <div class="feature">
+            <h3>📚 Courses</h3>
+            <p>Learn HTML, CSS, Java, Python and more.</p>
+        </div>
+
+        <div class="feature">
+            <h3>📝 Assignments</h3>
+            <p>Practice your knowledge through assignments.</p>
+        </div>
+
+        <div class="feature">
+            <h3>📊 Progress Tracking</h3>
+            <p>Track completed lessons and learning progress.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 SmartLearn. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
